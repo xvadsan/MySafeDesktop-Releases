@@ -1,16 +1,16 @@
 # MySafe Desktop — Releases
 
-Публичный репозиторий установочных сборок десктопного приложения **MySafe**.
+Публичный репозиторий установочных и portable-сборок десктопного приложения **MySafe**.
 
-Здесь не хранится исходный код: готовые установщики и контрольные суммы публикуются в разделе [Releases](../../releases).
+Здесь не хранится исходный код: готовые установщики, portable-сборки и контрольные суммы публикуются в разделе [Releases](../../releases).
 
 ## Скачать последнюю версию
 
-| Платформа | Установщик |
-| --- | --- |
-| macOS (Apple Silicon, arm64) | [MySafe-macOS-arm64.dmg](../../releases/latest/download/MySafe-macOS-arm64.dmg) |
-| Windows (x64) | [MySafe-Windows-x64.msi](../../releases/latest/download/MySafe-Windows-x64.msi) |
-| Контрольные суммы | [SHA256SUMS.txt](../../releases/latest/download/SHA256SUMS.txt) |
+| Платформа | Установщик | Portable |
+| --- | --- | --- |
+| macOS (Apple Silicon, arm64) | [MySafe-macOS-arm64.dmg](../../releases/latest/download/MySafe-macOS-arm64.dmg) | [MySafe-macOS-arm64-portable.zip](../../releases/latest/download/MySafe-macOS-arm64-portable.zip) |
+| Windows (x64) | [MySafe-Windows-x64.msi](../../releases/latest/download/MySafe-Windows-x64.msi) | [MySafe-Windows-x64-portable.zip](../../releases/latest/download/MySafe-Windows-x64-portable.zip) |
+| Контрольные суммы | [SHA256SUMS.txt](../../releases/latest/download/SHA256SUMS.txt) | |
 
 Ссылки `releases/latest/download/...` всегда ведут на файлы последнего релиза.
 
@@ -19,21 +19,24 @@
 macOS / Linux:
 
 ```bash
-shasum -a 256 MySafe-macOS-arm64.dmg
+shasum -a 256 MySafe-macOS-arm64.dmg MySafe-macOS-arm64-portable.zip
 ```
 
 Windows (PowerShell):
 
 ```powershell
 Get-FileHash .\MySafe-Windows-x64.msi -Algorithm SHA256
+Get-FileHash .\MySafe-Windows-x64-portable.zip -Algorithm SHA256
 ```
 
 Сравните полученный хеш со значением для соответствующего файла в `SHA256SUMS.txt` из того же релиза.
 
 ## Установка
 
-- **macOS**: откройте `.dmg`, перетащите `MySafe` в папку `Applications`.
-- **Windows**: запустите `.msi` и следуйте инструкциям установщика.
+- **macOS (установщик)**: откройте `.dmg`, перетащите `MySafe` в папку `Applications`.
+- **Windows (установщик)**: запустите `.msi` и следуйте инструкциям установщика; после установки появятся ярлыки MySafe на рабочем столе и в меню «Пуск».
+- **macOS portable**: распакуйте `MySafe-macOS-arm64-portable.zip` и откройте `MySafe.app`; при желании перетащите его в `Applications`.
+- **Windows portable**: распакуйте `MySafe-Windows-x64-portable.zip` и запустите `MySafe\MySafe.exe`; установка не требуется.
 
 ## Версии
 
