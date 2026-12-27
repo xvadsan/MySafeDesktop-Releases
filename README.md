@@ -1,4 +1,4 @@
-# MySafe Desktop — Releases
+# MySafe Desktop — готовые сборки
 
 Публичный репозиторий установочных и portable-сборок десктопного приложения **MySafe**.
 
