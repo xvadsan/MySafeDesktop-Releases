@@ -12,8 +12,6 @@
 | Windows (x64) | [MySafe-Windows-x64.msi](../../releases/latest/download/MySafe-Windows-x64.msi) | [MySafe-Windows-x64-portable.zip](../../releases/latest/download/MySafe-Windows-x64-portable.zip) |
 | Контрольные суммы | [SHA256SUMS.txt](../../releases/latest/download/SHA256SUMS.txt) | |
 
-Ссылки `releases/latest/download/...` всегда ведут на файлы последнего релиза.
-
 ## Проверка контрольной суммы
 
 macOS / Linux:
