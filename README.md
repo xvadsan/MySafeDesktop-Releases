@@ -34,6 +34,16 @@
 - **macOS portable**: распакуйте `MySafe-macOS-arm64-portable.zip` и откройте `MySafe.app`; при желании перетащите его в `Applications`.
 - **Windows portable**: распакуйте `MySafe-Windows-x64-portable.zip` и запустите `MySafe\MySafe.exe`; установка не требуется.
 
+## Мобильная версия
+
+| Магазин | Приложение |
+| --- | --- |
+| Google Play | [My Safe: documents, passwords](https://play.google.com/store/apps/details?id=ru.devrobots.privateCard) |
+| RuStore | [Мой Сейф: документы и пароли](https://www.rustore.ru/catalog/app/ru.devrobots.privateCard) |
+| AppGallery | [Мой Сейф](https://appgallery.huawei.com/#/app/C118646417) |
+
+Сайт: [mysafeapp.ru](https://mysafeapp.ru/) · Обсуждение на 4PDA: [Мой Сейф (ex.Private Card)](https://4pda.to/forum/index.php?showtopic=1044749)
+
 <details>
 <summary>Проверка контрольной суммы</summary>
 
