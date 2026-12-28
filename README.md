@@ -1,8 +1,21 @@
-# MySafe Desktop — готовые сборки
+<div align="center">
 
-Публичный репозиторий установочных и portable-сборок десктопного приложения **MySafe**.
+<img src="assets/icon.png" width="128" alt="MySafe">
 
-Готовые установщики, portable-сборки и контрольные суммы публикуются в разделе [Releases](../../releases).
+<h1>MySafe Desktop</h1>
+
+Локальное хранилище паролей, карточек, документов, заметок и файлов для macOS и Windows.
+
+<a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/xvadsan/MySafeDesktop-Releases?style=flat-square&label=release" alt="Последний релиз"></a>
+<img src="https://img.shields.io/badge/macOS-arm64-1f6feb?style=flat-square" alt="macOS arm64">
+<img src="https://img.shields.io/badge/Windows-x64-1f6feb?style=flat-square" alt="Windows x64">
+<a href="../../releases"><img src="https://img.shields.io/github/downloads/xvadsan/MySafeDesktop-Releases/total?style=flat-square&label=downloads" alt="Скачивания"></a>
+
+</div>
+
+<p align="center">
+  <img src="assets/screenshot.png" alt="Главное окно MySafe Desktop" width="800">
+</p>
 
 ## Скачать последнюю версию
 
@@ -12,7 +25,17 @@
 | Windows (x64) | [MySafe-Windows-x64.msi](../../releases/latest/download/MySafe-Windows-x64.msi) | [MySafe-Windows-x64-portable.zip](../../releases/latest/download/MySafe-Windows-x64-portable.zip) |
 | Контрольные суммы | [SHA256SUMS.txt](../../releases/latest/download/SHA256SUMS.txt) | |
 
-## Проверка контрольной суммы
+Предыдущие версии и список изменений — на странице [Releases](../../releases).
+
+## Установка
+
+- **macOS (установщик)**: откройте `.dmg`, перетащите `MySafe` в папку `Applications`.
+- **Windows (установщик)**: запустите `.msi` и следуйте инструкциям установщика; после установки появятся ярлыки MySafe на рабочем столе и в меню «Пуск».
+- **macOS portable**: распакуйте `MySafe-macOS-arm64-portable.zip` и откройте `MySafe.app`; при желании перетащите его в `Applications`.
+- **Windows portable**: распакуйте `MySafe-Windows-x64-portable.zip` и запустите `MySafe\MySafe.exe`; установка не требуется.
+
+<details>
+<summary>Проверка контрольной суммы</summary>
 
 macOS / Linux:
 
@@ -29,15 +52,4 @@ Get-FileHash .\MySafe-Windows-x64-portable.zip -Algorithm SHA256
 
 Сравните полученный хеш со значением для соответствующего файла в `SHA256SUMS.txt` из того же релиза.
 
-## Установка
-
-- **macOS (установщик)**: откройте `.dmg`, перетащите `MySafe` в папку `Applications`.
-- **Windows (установщик)**: запустите `.msi` и следуйте инструкциям установщика; после установки появятся ярлыки MySafe на рабочем столе и в меню «Пуск».
-- **macOS portable**: распакуйте `MySafe-macOS-arm64-portable.zip` и откройте `MySafe.app`; при желании перетащите его в `Applications`.
-- **Windows portable**: распакуйте `MySafe-Windows-x64-portable.zip` и запустите `MySafe\MySafe.exe`; установка не требуется.
-
-## Версии
-
-Актуальный релиз: **9.9.8**.
-
-Предыдущие версии доступны на странице [Releases](../../releases). Имена файлов в каждом релизе одинаковые, поэтому прямая ссылка на последнюю версию не меняется.
+</details>
