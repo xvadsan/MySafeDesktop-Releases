@@ -42,7 +42,11 @@
 | RuStore | [Мой Сейф: документы и пароли](https://www.rustore.ru/catalog/app/ru.devrobots.privateCard) |
 | AppGallery | [Мой Сейф](https://appgallery.huawei.com/#/app/C118646417) |
 
-Сайт: [mysafeapp.ru](https://mysafeapp.ru/) · 4PDA (Android): [Мой Сейф (ex.Private Card)](https://4pda.to/forum/index.php?showtopic=1044749)
+## Ссылки
+
+- **Сайт**: [mysafeapp.ru](https://mysafeapp.ru/)
+- **4PDA (Android)**: [Мой Сейф (ex.Private Card)](https://4pda.to/forum/index.php?showtopic=1044749)
+- **4PDA (ПК)**: [Мой Сейф для ПК](https://4pda.to/forum/index.php?showtopic=1132217#entry146622983)
 
 <details>
 <summary>Проверка контрольной суммы</summary>
@@ -63,7 +67,3 @@ Get-FileHash .\MySafe-Windows-x64-portable.zip -Algorithm SHA256
 Сравните полученный хеш со значением для соответствующего файла в `SHA256SUMS.txt` из того же релиза.
 
 </details>
-
----
-
-Обсуждение на 4PDA: [Мой Сейф для ПК](https://4pda.to/forum/index.php?showtopic=1132217#entry146622983)
